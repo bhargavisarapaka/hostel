@@ -12,7 +12,7 @@ import Contact from "./pages/Contact";
 import Login from "./pages/Login";
 import Dashboard from "./pages/Dashboard";
 import StudentDetails from "./pages/StudentDetails";
-import StatsCard from "./Components/StatsCard";
+import StatsCard from "./components/StatsCard";
 import ProtectedRoute from "./components/ProtectedRoute";
 
 function App() {
