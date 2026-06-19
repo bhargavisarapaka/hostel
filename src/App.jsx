@@ -1,5 +1,6 @@
- import { Routes, Route } from "react-router-dom";
+import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
+import ProtectedRoute from "./components/ProtectedRoute";
 
 import Home from "./pages/Home";
 import Rooms from "./pages/Rooms";
@@ -12,8 +13,8 @@ import Contact from "./pages/Contact";
 import Login from "./pages/Login";
 import Dashboard from "./pages/Dashboard";
 import StudentDetails from "./pages/StudentDetails";
-import StatsCard from "./components/StatsCard";
-import ProtectedRoute from "./components/ProtectedRoute";
+
+import "./App.css";
 
 function App() {
   return (
